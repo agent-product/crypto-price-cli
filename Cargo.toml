@@ -1,0 +1,19 @@
+[package]
+name = "crypto-price-cli"
+version = "0.1.0"
+edition = "2021"
+description = "A CLI tool to fetch real-time cryptocurrency prices"
+license = "MIT"
+authors = ["Your Name <your.email@example.com>"]
+
+[[bin]]
+name = "crypto-price"
+path = "src/main.rs"
+
+[dependencies]
+reqwest = { version = "0.11", features = ["json"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+clap = { version = "4.0", features = ["derive"] }
+colored = "2.0"
+tokio = { version = "1.0", features = ["full"] }
